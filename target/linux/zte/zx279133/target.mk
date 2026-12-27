@@ -30,31 +30,8 @@ DEFAULT_PACKAGES += \
 	kmod-ipt-conntrack-extra \
 	kmod-ipt-ipopt \
 	kmod-ipt-ipset \
-	kmod-nf-nat6 \
-	kmod-ip6-tunnel \
-	kmod-sit \
-	kmod-ipip \
-	kmod-gre \
-	kmod-gre6 \
-	kmod-wireguard \
-	kmod-vxlan \
-	ds-lite \
-	6in4 \
-	6rd \
-	gre \
-	wireguard-tools \
-	luci-proto-ipv6 \
-	luci-proto-wireguard \
-	luci-proto-gre \
 	ethtool \
 	kmod-inet-diag \
-	kmod-ipsec \
-	kmod-ipsec4 \
-	kmod-ipsec6 \
-	kmod-xfrm-interface \
-	kmod-nft-xfrm \
-	xfrm \
-	luci-proto-xfrm \
 	kmod-tls \
 	kmod-dm \
 	kmod-crypto-essiv \
