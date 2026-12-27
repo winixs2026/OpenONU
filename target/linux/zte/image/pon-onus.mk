@@ -29,15 +29,11 @@ ZTE_ONU_COMMON_PACKAGES := \
 	kmod-gpio-button-hotplug \
 	kmod-zte-direct-ge kmod-zte-npu-pon \
 	zte-pon-tools luci-app-zte-pon luci-i18n-zte-pon-zh-cn \
-	npu-qos sqm-npu-policy luci-app-zte-sqm luci-i18n-zte-sqm-zh-cn \
-	kmod-usb-core kmod-usb-storage kmod-usb-storage-uas kmod-loop \
 	dnsmasq-full ip-full ip-bridge mdio-tools i2c-tools \
 	firewall4 nftables-json \
-	kmod-usb-ledtrig-usbport \
-	luci-base luci-mod-admin-full luci-app-firewall luci-theme-bootstrap luci-theme-openonu \
-	luci-proto-ipv6 luci-proto-ppp ppp ppp-mod-pppoe \
-	odhcp6c odhcpd-ipv6only \
-	dropbear uhttpd uhttpd-mod-ubus uhttpd-mod-ucode openssh-sftp-server \
+	luci-base luci-mod-admin-full luci-app-firewall luci-theme-openonu \
+	luci-proto-ppp ppp ppp-mod-pppoe \
+	dropbear uhttpd uhttpd-mod-ubus uhttpd-mod-ucode \
 	mtd ubi-utils nand-utils
 
 # Pure shared PON ONU base (SoC NPU/SQM/PON packages + FIT kernel/initramfs).

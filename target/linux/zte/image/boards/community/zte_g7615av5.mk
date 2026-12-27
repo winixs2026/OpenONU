@@ -21,15 +21,10 @@ define Device/zte_g7615av5
   KERNEL_SIZE := 16384k
   DEVICE_PACKAGES += \
 	kmod-zte-zx279201 \
-	kmod-leds-zx279133-sr \
 	kmod-mt7915e \
 	kmod-mt7916-firmware \
 	wpad-openssl \
-	zte-wlan-caldata \
-	zte-fttrd \
-	zte-meshd \
-	luci-app-zte-fttr \
-	luci-app-zte-mesh
+	zte-wlan-caldata
   SUPPORTED_DEVICES := zte,g7615av5 zte,zxhn-g7615av5
 endef
 TARGET_DEVICES += zte_g7615av5
