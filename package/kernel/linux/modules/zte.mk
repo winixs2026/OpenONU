@@ -71,11 +71,7 @@ $(eval $(call KernelPackage,leds-zx279133-sr))
 define KernelPackage/zte-fnoffload
   SUBMENU:=Network Devices
   TITLE:=ZTE ZX279133 NPPT flowtable hardware offload
-  DEPENDS:=@TARGET_zte +kmod-zte-npu +kmod-nf-flow +kmod-nft-offload \
-	+IPV6:kmod-nf-nat6 +kmod-ipip +IPV6:kmod-ip6-tunnel +IPV6:kmod-sit \
-	+kmod-gre +IPV6:kmod-gre6 +kmod-vxlan +kmod-wireguard \
-	+kmod-ipsec +kmod-ipsec4 +IPV6:kmod-ipsec6 +IPV6:kmod-xfrm-interface \
-	+kmod-nft-xfrm
+  DEPENDS:=@TARGET_zte +kmod-zte-npu +kmod-nf-flow +kmod-nft-offload
   KCONFIG:=CONFIG_ZTE_ZX279133_FNOFFLOAD=m
   FILES:=$(LINUX_DIR)/drivers/net/ethernet/zte/fnoffload.ko
   AUTOLOAD:=$(call AutoLoad,42,fnoffload)
