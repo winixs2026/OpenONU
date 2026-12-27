@@ -97,7 +97,7 @@ jobs:
           assert_cfg 'CONFIG_PACKAGE_luci-mod-admin-full=y'
           assert_cfg 'CONFIG_PACKAGE_luci-app-firewall=y'
           assert_cfg 'CONFIG_PACKAGE_luci-theme-openonu=y'
-          assert_cfg 'CONFIG_PACKAGE_uhttpd=y'
+          assert_cfg 'CONFIG_PACKAGE_uhttpd=m'
           assert_cfg 'CONFIG_PACKAGE_dnsmasq-full=y'
           assert_cfg 'CONFIG_PACKAGE_firewall4=y'
           assert_cfg 'CONFIG_PACKAGE_ppp=m'
